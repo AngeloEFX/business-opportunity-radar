@@ -12,7 +12,7 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from pathlib import Path
 
-USER_AGENT = "BusinessOpportunityRadar/0.1 (+https://github.com/AngeloEFX/business-opportunity-radar)"
+USER_AGENT = "BusinessOpportunityRadar/0.1"
 
 def local_name(tag):
     return tag.rsplit("}", 1)[-1].lower()
